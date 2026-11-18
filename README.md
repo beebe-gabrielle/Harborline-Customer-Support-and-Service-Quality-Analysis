@@ -1,4 +1,4 @@
-<img width="560" height="300" alt="image" src="https://github.com/user-attachments/assets/3696a6da-82bd-479d-870b-3bf711dcb767" />
+<img width="560" height="200" alt="image" src="https://github.com/user-attachments/assets/c0a616ce-506b-4fc2-806e-c6f1809d5dca" />
 
 
 # Harborline Support | Customer Support & Service Quality Analysis
