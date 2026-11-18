@@ -1,3 +1,5 @@
+<img width="560" height="300" alt="image" src="https://github.com/user-attachments/assets/2fc29700-93b1-4457-9d03-d848ede372b0" />
+
 # Harborline Support | Customer Support & Service Quality Analysis
 
 **Power BI Dashboard:** Coming soon
